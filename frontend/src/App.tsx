@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import Board from './components/Board';
 import Toolbar from './components/Toolbar';
 import Presence from './components/Presence';
@@ -156,6 +157,7 @@ export default function App() {
           but this board will be lost when you close the tab.
         </div>
       )}
+      <Analytics />
     </>
   );
 }
